@@ -38,7 +38,7 @@ Uses the **TrollGuard** API to block players whose Discord ID is marked as `acti
 
 ## Notes
 
-- Fail-open on API errors (player is allowed if the PTD API is down). Change the logic in `server.lua` if you prefer fail-closed.
+- Fail-open on API errors (player is allowed if the TrollGuard API is down). Change the logic in `server.lua` if you prefer fail-closed.
 - No database / permanent ban list is written – it only checks live against the PTD API every connect.
 - Compatible with most ban systems; this simply prevents the connection before the player fully joins.
 
